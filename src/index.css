@@ -1,0 +1,142 @@
+*{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hanken Grotesk",Arial,sans-serif;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  
+}
+
+header{
+  text-align: center;
+}
+header>h1{
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: antiquewhite;
+}
+header>p{
+  font-size: 0.86rem;
+}
+section.game-status{
+  text-align: center;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  margin-block: 30px;
+  min-height: 61px;
+  color: antiquewhite;
+  gap: 10px;
+}
+
+section.game-status.won{
+  background-color: rgb(91, 219, 11);
+  
+}
+section.game-status.again{
+  background-color: red;
+}
+
+section.game-status.farewell{
+  background-color: #7c3aed;
+  border: 1px dashed #323232;
+}
+
+section.language-chips{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: 350px;
+  margin-bottom: 46px;
+}
+span.chips{
+  border-radius: 3px;
+  padding: 4.5px;
+  position: relative;
+}
+span.chips.lost::before{
+  content: "💀";
+  display: flex;
+  background-color: rgba(0,0,0, 0.7);
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  font-size: 0.85rem;
+  top: 0;
+  left: 0;
+}
+section.letters {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  
+}
+
+section.letters span {
+  
+  background-color: #403e3e;
+  color: rgb(18, 244, 18);
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+section.letters span.miss-letter{
+    color: red;
+}
+
+section.alphabet-keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 30px;
+  max-width: 350px;
+}
+
+section.alphabet-keyboard button{
+  height: 40px;
+  width: 44px;
+  background-color: rgb(106, 26, 62);
+}
+
+section.alphabet-keyboard button.correct{
+  background-color: green;
+}
+section.alphabet-keyboard button.wrong{
+  background-color: red;
+}
+
+section.button-container{
+  display: flex;
+  justify-content: center;
+}
+
+
+
+.submit-button {
+  margin-top: 40px;
+  height: 26px;
+  width: 132px;
+  background-color: #7c3aed;
+  
+ 
+  
+ 
+}
+
